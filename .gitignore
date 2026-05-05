@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Local editor and tooling state
+.playwright-mcp/
+playwright_console.txt
+.vscode/
+.idea/
+
+# Secrets and local environment
+.env
+.env.*
+aplhavantage.txt
+
+# Generated databases and exports
+*.db
+*.sqlite
+*.sqlite3
+data/
+plots/
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
